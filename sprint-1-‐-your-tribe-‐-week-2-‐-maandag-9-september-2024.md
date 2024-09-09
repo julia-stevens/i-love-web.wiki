@@ -1,3 +1,5 @@
+## Analyseren & Ontwerpen
+
 ### 3 dingen die ik heb geleerd: 
 1. Wat een teamcanvas is en wat de waarde is; namelijk het leren kennen van mijn teamgenoten en concrete afspraken maken over de samenwerking: https://github.com/julia-stevens/your-tribe-squad-page/issues/1
 <img width="934" alt="image" src="https://github.com/user-attachments/assets/96619be7-1294-4697-981e-3d4cba00b8db">
