@@ -6,6 +6,8 @@
 
 
 2. Leren werken met figma, ik heb hierin mijn schetsen concreter gemaakt: 
+
+https://www.figma.com/design/ID0gXOfa6vxaMRj2leorYf/Squad-Page-Wireframes---de-Eendtjes?node-id=0-1&t=XRYhqC2NkxCxBgFW-1
  
 <img width="711" alt="Screenshot 2024-09-09 at 15 40 22" src="https://github.com/user-attachments/assets/8e682b71-f62e-45ef-b264-18603d749683">
 <img width="707" alt="Screenshot 2024-09-09 at 15 40 29" src="https://github.com/user-attachments/assets/c8a3c497-f7ee-4981-9b44-2dcdb4ff6a88">
