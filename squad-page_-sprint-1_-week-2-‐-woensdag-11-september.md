@@ -4,8 +4,7 @@
 ## woensdag 10 september 
 ### bouwen
 Ik liep gister en vandaag vast bij het maken van de card voor de studenten op de squad page. In het ontwerp hebben we een border lopen onder een aantal andere onderdelen en kreeg het niet voor elkaar om dit te realiseren, zie afbeelding van het ontwerp: 
-* 
-![image](https://github.com/user-attachments/assets/eaef9a2c-7870-4f0f-a904-92e10f081c9a)
+* ![image](https://github.com/user-attachments/assets/eaef9a2c-7870-4f0f-a904-92e10f081c9a)
 
 Ik heb vandaag hulp gevraagd aan een van de docenten en hij heeft in codepen een voorbeeld gemaakt: https://codepen.io/shooft/pen/oNrVpeP
 
