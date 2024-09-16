@@ -16,3 +16,12 @@ Welkom bij mijn _tijdelijke_ I Love Web omgeving
 | woe | https://github.com/julia-stevens/i-love-web/wiki/squad-page_-sprint-1_-week-2-%E2%80%90-woensdag-11-september | 
 | do | https://github.com/julia-stevens/i-love-web/wiki/squad-page_-sprint-1_-week-2-%E2%80%90-donderdag-12-september | 
 | vrij | https://github.com/julia-stevens/i-love-web/wiki/squad-page_-sprint-1_-week-2-%E2%80%90-vrijdag-13-september | 
+
+| Sprint 1 | Your Tribe |
+| --- | --- |
+| Week 3 | Squad Page |
+| ma |  | 
+| di |  | 
+| woe |  | 
+| do |  | 
+| vrij |  | 
