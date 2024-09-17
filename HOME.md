@@ -20,7 +20,7 @@ Welkom bij mijn _tijdelijke_ I Love Web omgeving
 | Sprint 1 | Your Tribe |
 | --- | --- |
 | Week 3 | Squad Page |
-| ma |  | 
+| ma | https://github.com/julia-stevens/i-love-web/wiki/squad-page_-sprint-1_-week-3-%E2%80%90-maandag-16-september | 
 | di |  | 
 | woe |  | 
 | do |  | 
