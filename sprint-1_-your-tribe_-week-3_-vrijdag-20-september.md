@@ -7,6 +7,8 @@ Vandaag volgde ik les over visual thinking:
 * <img width="400" alt="image" src="https://github.com/user-attachments/assets/fa89f32f-6619-4338-b2da-22beb14aaa56">
 * ![image](https://github.com/user-attachments/assets/e880ecb7-d820-4990-95a8-6d220e3e3451)
 
+### connecting commits
+
 Daarnaast hebben we onze issues en commits in kaart gebracht: 
 * <img width="385" alt="image" src="https://github.com/user-attachments/assets/41dbbcdc-75fc-4303-99f7-64318ef09527">
 * <img width="319" alt="image" src="https://github.com/user-attachments/assets/022bb042-ae5b-4e84-9c95-c99ac31eb129">
