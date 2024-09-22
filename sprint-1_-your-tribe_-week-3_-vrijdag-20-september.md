@@ -8,6 +8,7 @@ Vandaag volgde ik les over visual thinking:
 * ![image](https://github.com/user-attachments/assets/e880ecb7-d820-4990-95a8-6d220e3e3451)
 
 Daarnaast hebben we onze issues en commits in kaart gebracht: 
+* <img width="385" alt="image" src="https://github.com/user-attachments/assets/41dbbcdc-75fc-4303-99f7-64318ef09527">
 * <img width="319" alt="image" src="https://github.com/user-attachments/assets/022bb042-ae5b-4e84-9c95-c99ac31eb129">
 
 Door onze issues en commits zo uit te schrijven, ben ik tot een aantal inzichten gekomen: 
