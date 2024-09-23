@@ -8,7 +8,14 @@ Daarna gingen we eerst individueel aan de slag met de debriefing en daarna hebbe
 
 
 * noem 3 dingen die je vandaag hebt geleerd? 
-1. Ik heb geleerd wat briefen en debriefen is
-2. 
+1. Ik heb geleerd wat briefen en debriefen is 
 
-* formuleer 2 leervaren over wat je deze week wil leren 
+2. Ik heb geleerd hoe je een debrief schrijft: 
+[Debrief Opdracht Triple Mediahuis - Squad 1G (Robin, Viresh, Julia).pdf](https://github.com/user-attachments/files/17104074/Debrief.Opdracht.Triple.Mediahuis.-.Squad.1G.Robin.Viresh.Julia.pdf)
+
+3. Ik heb geleerd 
+
+* formuleer 2 leervragen over wat je deze week wil leren 
+
+1. Hoe wordt een debrief in het werkveld opgesteld? Is dit een uitgebreid document, of juist heel concreet? 
+2. In hoeverre heb ik/ hebben wij de opdracht juist beschreven en verwoord? 
