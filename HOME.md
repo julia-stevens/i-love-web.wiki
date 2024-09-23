@@ -7,6 +7,7 @@ Welkom bij mijn _tijdelijke_ I Love Web omgeving
 | di | https://github.com/julia-stevens/i-love-web/wiki/profile-card-%E2%80%90-sprint-1-%E2%80%90-your-tribe-%E2%80%90-dinsdag-3-september-2024 |
 | woe | https://github.com/julia-stevens/i-love-web/wiki/profile-card-%E2%80%90-sprint-1-%E2%80%90-your-tribe-%E2%80%90-woensdag-4-september-2024 |
 | do | https://github.com/julia-stevens/i-love-web/wiki/profile-card-%E2%80%90-sprint-1-%E2%80%90-your-tribe-%E2%80%90-donderdag-5-september-2024 |
+| Week 2 | Squad Page |
 | ma | https://github.com/julia-stevens/i-love-web/wiki/squad-page_-sprint-1_-week-2-%E2%80%90-maandag-9-september | 
 | di | https://github.com/julia-stevens/i-love-web/wiki/squad-page_-sprint-1_-week-2-%E2%80%90-dinsdag-10-september | 
 | woe | https://github.com/julia-stevens/i-love-web/wiki/squad-page_-sprint-1_-week-2-%E2%80%90-woensdag-11-september | 
@@ -21,7 +22,7 @@ Welkom bij mijn _tijdelijke_ I Love Web omgeving
 
 | Sprint 2 | The Client |
 | --- | --- |
-| Week 2 | Squad Page |
+| Week 1 | Client Website |
 | ma | https://github.com/julia-stevens/i-love-web/wiki/sprint-2-%E2%80%90-the-client-%E2%80%90-week-1-%E2%80%90-maandag-23-september |
 
 
