@@ -1,3 +1,9 @@
+# Sprint 2
+## The client website
+
+### Week 1
+### Maandag 23 september 2024
+
 * wat heb je vandaag gedaan? 
 
 Ik heb vandaag een project gekozen voor de aankomende sprints, namelijk Mediahuis/Triple. Vervolgens ben ik met de groep de briefing van de opdrachtgever gaan voorbereiden door de opdracht door te nemen en vragen op te stellen. 
