@@ -4,7 +4,7 @@
 ### Week 1
 ### Donderdag 26 september
 
-Wat heb je gedaan? / Wat heb je geleerd
+## Wat heb je gedaan? / Wat heb je geleerd
 
 1. Ik heb een nieuwe breakdown schets gemaakt: 
 
@@ -17,3 +17,7 @@ Ik heb wat meer onderzoek gedaan naar bepaalde elementen, zoals:
 
 * Ik heb geleerd wat een `aria-label` is, namelijk: een label dat gebruikt voor interactieve elementen (https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA/Attributes/aria-label)
 * Ik heb dit toegepast in mijn code, bij bijvoorbeeld de `nav`. Deze gebruik ik namelijk twee keer en met het aria-label weet een bezoeker met een screen-reader welke primair is en welke secundair is. 
+
+## Wat ga je doen? 
+* Ik ga an de slag met het verder opbouwen van de pagina
+* Ik ga onderzoek doen naar hoe een tijdsindicatie balk te maken
