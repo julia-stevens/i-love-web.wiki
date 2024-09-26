@@ -54,7 +54,8 @@ Voor mobiel heb ik de eerste breakdown schets gemaakt:
 2. Hoe maak je een hamburger menu in HTML? 
 3. Hoe maak een tijd slider met de huidige tijd in HTML? 
 
-
+### Wat ga je nu doen? 
+Ik ga aan de slag met de HTML structuur: https://github.com/julia-stevens/the-client-website/issues/1
 
 
 
