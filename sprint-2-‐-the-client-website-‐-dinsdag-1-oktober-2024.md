@@ -11,6 +11,7 @@
 **Geleerd**
 * `flex-grow` ruimte die overblijft opvullen 
 * `flex-direction: column` align en justify draaien mee
+* `overflow-x` `overflow-y` `auto` `scroll`
 
 ### Experiment JS, huidige tijd en scroll snap 
 * eenvoudige code pen: https://codepen.io/js1909/pen/dyxGYXO
