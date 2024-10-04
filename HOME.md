@@ -31,7 +31,9 @@ Welkom bij mijn _tijdelijke_ I Love Web omgeving
 | Week 2 | Client Website |
 | ma | https://github.com/julia-stevens/i-love-web/wiki/sprint-2-%E2%80%90-the-client-website-%E2%80%90-maandag-30-september-2024 |
 | di | https://github.com/julia-stevens/i-love-web/wiki/sprint-2-%E2%80%90-the-client-website-%E2%80%90-dinsdag-1-oktober-2024 |
-
+| woe |  |
+| do |  |
+| vrij |  |
 
 
 
