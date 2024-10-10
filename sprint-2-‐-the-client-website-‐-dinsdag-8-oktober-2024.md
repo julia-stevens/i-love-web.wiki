@@ -12,5 +12,8 @@ Hiervoor heb ik een voorbeeld gevonden, namelijk: https://jsfiddle.net/mariusc23
 
 Op basis van deze tutorial heb ik deze functionaliteit kunnen verwezenlijken: 
 
-Uploading Screen Recording 2024-10-10 at 15.33.46.mov…
+https://github.com/user-attachments/assets/4a5188d3-434f-4042-b4a8-bee0e90f258e
+
+
+
 
