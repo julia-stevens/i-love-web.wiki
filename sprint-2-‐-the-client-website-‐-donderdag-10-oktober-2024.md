@@ -13,3 +13,4 @@ Feedback & Input:
 * Ga aan de slag met de tijdlijn en laat een verschil zijn in de grootte van de kaartjes m.b.t. duur van het programma. 
 * Wat betreft de opdrachtgever kan de header, etc. volledig buiten beschouwing gelaten worden en kunnen wij ons gaan richten op puur de weergave van de programmering. 
 * Let op semantische HTML
+* Ga tijdens de volgende sprint dus vooral aan de slag met het gezamenlijke programma en voor je hierin vrij om het te ontwerpen zoals je wilt. Ga mooie dingen maken.
