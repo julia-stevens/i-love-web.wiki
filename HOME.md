@@ -34,13 +34,27 @@ Welkom bij mijn _tijdelijke_ I Love Web omgeving
 | woe | https://github.com/julia-stevens/i-love-web/wiki/sprint-2-%E2%80%90-the-client-website-%E2%80%90-woensdag-2-oktober-2024 |
 | do | https://github.com/julia-stevens/i-love-web/wiki/sprint-2-%E2%80%90-the-client-website-%E2%80%90-donderdag-3-oktober-2024 |
 | vrij | https://github.com/julia-stevens/i-love-web/wiki/sprint-2-%E2%80%90-the-client-website-%E2%80%90-vrijdag-4-oktober-2024 |
-| Week 2 | Client Website |
+| Week 3 | Client Website |
 | ma | https://github.com/julia-stevens/i-love-web/wiki/sprint-2-%E2%80%90-the-client-website-%E2%80%90-maandag-7-oktober-2024 |
 | di | https://github.com/julia-stevens/i-love-web/wiki/sprint-2-%E2%80%90-the-client-website-%E2%80%90-dinsdag-8-oktober-2024 |
 | woe | https://github.com/julia-stevens/i-love-web/wiki/sprint-2-%E2%80%90-the-client-website-%E2%80%90-woensdag-9-oktober-2024 |
 | do | https://github.com/julia-stevens/i-love-web/wiki/sprint-2-%E2%80%90-the-client-website-%E2%80%90-donderdag-10-oktober-2024 |
 | vrij |  |
 
+| Sprint 3 | All Human Accessible Website |
+| --- | --- |
+| Week 1 | All Human Accessible Website |
+| ma | https://github.com/julia-stevens/i-love-web/wiki/sprint-3-%E2%80%90-week-1-%E2%80%90-maandag-14-oktober-2024 |
+| di | https://github.com/julia-stevens/i-love-web/wiki/squad-page_-sprint-1_-week-3-%E2%80%90-dinsdag-17-september |
+| woe | https://github.com/julia-stevens/i-love-web/wiki/sprint-3-%E2%80%90-week-1-%E2%80%90-woensdag-16-oktober-2024 |
+| do | https://github.com/julia-stevens/i-love-web/wiki/sprint-3-%E2%80%90-week-1-%E2%80%90-donderdag-17-oktober-2024 |
+| vrij | https://github.com/julia-stevens/i-love-web/wiki/sprint-3-%E2%80%90-week-1-%E2%80%90-vrijdag-18-oktober |
+| Week 2 | All Human Accessible Website |
+| ma |  |
+| di |  |
+| woe |  |
+| do |  |
+| vrij |  |
 
 
 
