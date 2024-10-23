@@ -1,0 +1,3 @@
+- schrijf 3 dingen die je vandaag hebt gedaan
+- beschrijf 2 verbeteringen die je in je readme hebt gemaakt sinds vorige keer
+- schrijf 1 ding dat je anders aan gaat pakken tijdens de komende sprint review
