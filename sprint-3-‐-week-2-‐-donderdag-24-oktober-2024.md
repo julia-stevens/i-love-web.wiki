@@ -15,3 +15,4 @@ Tijdens de sprint review heb ik, samen met mijn groep, ons individuele werk gepr
 **Vervolgstappen**
 * Ik ga aan de slag met een nieuw ontwerp. Hierbij wil ik meer gaan variëren met de cards van de show blokken en proberen om de hoeveelheid witruimte te beperken.
 * Ik wil ook gaan experimenteren met een overzicht gericht vanuit één bepaalde zender. Er staat dus 1 zender centraal, waaruit een gebruiker de programmering van de andere zenders ook zou kunnen bekijken.  
+* Ik ga aan de slag met eenvoudigere functionaliteiten met JS, die passen bij mijn niveau. Ik ga proberen om in HTML dus één `time` element te schrijven en dit met JS aan te laten vullen. 
