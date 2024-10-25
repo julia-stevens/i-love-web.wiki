@@ -16,3 +16,7 @@
 ### Schrijf op wat je nu gaat doen voor de opdracht.
 * Eerder heb ik de cards op de pagina responsive gemaakt met media queries, maar ik ga dit nu doen door gebruik te maken van `clamp`
 #de23b8bde1b15c1b2223336db1b9e4e531c7b976
+
+https://github.com/julia-stevens/the-client-website/commit/4f931550636aad31324f5bd5b9ab3b9f648f8fa9
+https://github.com/julia-stevens/the-client-website/commit/de23b8bde1b15c1b2223336db1b9e4e531c7b976
+https://github.com/julia-stevens/the-client-website/commit/63b15244e5126c7cc1f0451e1d49a2616b0a0689
