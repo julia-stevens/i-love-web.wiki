@@ -10,7 +10,7 @@
 * Ik heb geleerd het het fijnst lezen is, is een regel 10-12 woorden bevat
 
 ### Schrijf op welke CSS feature over typografie je gaat onderzoeken (Em, Vi, Clamp? Iets anders?)
-* Ik heb onderzoek gedaan naar `clamp`
+* Ik heb onderzoek gedaan naar `clamp` https://css-tricks.com/linearly-scale-font-size-with-css-clamp-based-on-the-viewport/
 <img width="1160" alt="image" src="https://github.com/user-attachments/assets/af7e91f7-73bf-4398-a8b3-bf5d81521295">
 
 ### Schrijf op wat je nu gaat doen voor de opdracht.
