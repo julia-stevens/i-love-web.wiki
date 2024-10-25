@@ -45,7 +45,7 @@ Welkom bij mijn _tijdelijke_ I Love Web omgeving
 | --- | --- |
 | Week 1 | All Human Accessible Website |
 | ma | https://github.com/julia-stevens/i-love-web/wiki/sprint-3-%E2%80%90-week-1-%E2%80%90-maandag-14-oktober-2024 |
-| di |  |
+| di | https://github.com/julia-stevens/i-love-web/wiki/sprint-3-%E2%80%90-week-1-%E2%80%90-dinsdag-15-oktober-2024 |
 | woe | https://github.com/julia-stevens/i-love-web/wiki/sprint-3-%E2%80%90-week-1-%E2%80%90-woensdag-16-oktober-2024 |
 | do | https://github.com/julia-stevens/i-love-web/wiki/sprint-3-%E2%80%90-week-1-%E2%80%90-donderdag-17-oktober-2024 |
 | vrij | https://github.com/julia-stevens/i-love-web/wiki/sprint-3-%E2%80%90-week-1-%E2%80%90-vrijdag-18-oktober |
