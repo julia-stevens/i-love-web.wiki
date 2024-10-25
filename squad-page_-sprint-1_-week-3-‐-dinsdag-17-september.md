@@ -12,7 +12,8 @@ Terwijl we dit aan het doen waren, besproken we ook per onderdeel wat er aangepa
 ### workshop css transform en transition
 Vanochtend heb ik de workshop over css transform en transitions gevolgd. Ik heb hier heel veel geleerd, omdat ik niet echt ervaring had met dit onderwerp. Ik heb de eerste opdracht volledig kunnen afronden, zie hier: https://codepen.io/js1909/pen/vYqqXYZ?editors=0100
 
-`      aria-label="linkje" a {
+```css
+     aria-label="linkje" a {
 	position:relative;
         // geen standaard streepje 	
 	text-decoration:none;
@@ -39,15 +40,15 @@ Vanochtend heb ik de workshop over css transform en transitions gevolgd. Ik heb 
 	transition:scale .3s;
 }
 
-// hover en focus
-[aria-label="linkje"] a:is(:hover, :focus)::after {
+        // hover en focus
+       [aria-label="linkje"] a:is(:hover, :focus)::after {
 	// JOUW CODE HIER
 	// transform-origin links
 	// horizontaal weer normaal (1), verticaal normale maat (1)
 	scale:1 1;
 	transform-origin:left;
 }
-`
+```
 
 Een toepasselijk onderdeel vind ik bijvoorbeeld deze, omdat deze vrij eenvoudig gebruikt kan worden op de squad page: 
 
