@@ -56,5 +56,25 @@ Welkom bij mijn _tijdelijke_ I Love Web omgeving
 | do | https://github.com/julia-stevens/i-love-web/wiki/sprint-3-%E2%80%90-week-2-%E2%80%90-donderdag-24-oktober-2024 |
 | vrij |  |
 
+| Sprint 4 | Look and Feel |
+| --- | --- |
+| Week 1 | Look and Feel |
+| ma |  |
+| di |  |
+| woe |  |
+| do |  |
+| vrij |  |
+| Week 2 | Look and Feel |
+| ma |  |
+| di |  |
+| woe |  |
+| do |  |
+| vrij |  |
+| Week 3 | Look and Feel |
+| ma |  |
+| di |  |
+| woe |  |
+| do |  |
+| vrij |  |
 
 
