@@ -53,3 +53,10 @@ Onze afspraken heb ik genoteerd in de [ReadMe](https://github.com/vsheo/look-and
 
 Vandaag hebben we een nieuwe afspraak gemaakt, namelijk over de benaming van (nieuwe) custom properties. Dit doen we volgens deze regel: 
 [element naam]-[element naam specificatie]-[beschrijving functie custom property]
+
+### Figma
+Gister ben ik aan de slag gegaan met het maken van nieuwe [schetsen](https://github.com/julia-stevens/i-love-web/wiki/sprint-4-%E2%80%90-week-1-%E2%80%90-dinsdag-12-november-2024#schetsen-mediahuis) voor mijn website voor de Mediahuis opdracht. Vandaag heb ik dit uitgewerkt in Figma, kijk hiervoor mijn 'SPRINT 4': https://www.figma.com/design/4i3L1RyzBQJ9AQWtMKp1Zr/Mediahuis-Gids-Design?node-id=0-1&t=Hcpn01ID35ABVajH-1. 
+
+<img src="https://github.com/user-attachments/assets/3bd5a155-73f4-4d27-985c-86e71fba5194" width="400"><img src="https://github.com/user-attachments/assets/01d195a1-b096-4052-83f1-4ff98319198e" width="400"><img src="https://github.com/user-attachments/assets/aae4a043-cf7e-4677-9b6f-41b1bf0d9efa" width="800">
+
+
