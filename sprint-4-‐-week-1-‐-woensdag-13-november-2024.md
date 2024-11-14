@@ -43,10 +43,20 @@ Eerst hadden we veel custom properties in de `:root` staan, maar vandaag hebben 
 
 Daarnaast hebben we de `:root` vervangen voor `body` voor een aantal globale eenheden, zoals: `font-size`: https://github.com/vsheo/look-and-feel-styleguide/blob/241f13059d4414676040bf38ee261966de9d70a5/mediahuis.css#L9-L12. 
 
-Ook heb ik geleerd dat specificity erg belangrijk is, met name bij het gebruiken en samenwerken van verschillende css bestanden. Hiervoor heb ik verschillende experimenten uitgevoerd: 
+Ook heb ik geleerd dat specificity erg belangrijk is, met name bij het gebruiken en samenwerken van verschillende css bestanden. Hiervoor heb ik verschillende [experimenten uitgevoerd](https://github.com/julia-stevens/look-and-feel-corporate-identity/tree/main/specificity%20experimenten).
+
+Ik heb geleerd dat `element` `class` `id` en `inline` een eigen 'weight' hebben en bepalen op welke volgorde stylen worden toegepast: 
+| naam |  weight |
+| ---- | ---- |
+| element | 0 0 0 1 |
+| class | 0 0 1 0|
+| id | 0 1 0 0 |
+| inline | 1 0 0 0 |
+
+Zie hier de resultaten van de experimenten: https://github.com/julia-stevens/look-and-feel-corporate-identity/blob/main/specificity%20experimenten/specificity.html
 
 ### Hoe ga je de nieuwe CSS in code verwerken? 
-Deze stylesheet ga ik koppelen aan mijn eigen werk. [nog aan vullen o.b.v. experimenten]
+Deze stylesheet ga ik koppelen aan mijn eigen werk. 
 
 ### Waar ga je afspraken noteren? 
 Onze afspraken heb ik genoteerd in de [ReadMe](https://github.com/vsheo/look-and-feel-styleguide/blob/main/README.md)
