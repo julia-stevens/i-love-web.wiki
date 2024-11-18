@@ -36,7 +36,7 @@ In HTML kan dit niet herschreven worden als `"brand-primary veronica"`, omdat Ra
 
 Kort gezegd, in de `primary` class wordt bv. de achtergrond kleur bepaald met de variabele `--brand-primary`. Voor elk radiostation (Veronica, SLAM, 100%NL en Sublime) is een class gemaakt waarin er een achtergrond wordt meegegeven aan de `--brand-primary` variabele. Hiermee zorgen we ervoor dat we maar één moeten aangegeven dát een element een achtergrond kleur krijgt en kunnen we in HTML, door het toevoegen van een class (zoals `primary-veronica`), bepalen welke kleur dit moet zijn.  
 
-##### [4. Uitleg README](https://github.com/vsheo/look-and-feel-styleguide/issues/4)
+##### [3. Uitleg README](https://github.com/vsheo/look-and-feel-styleguide/issues/4)
 **Commit**:  4a01c02
 
 README aangepast en meer uitleg toegevoegd van hoe de code kan worden toegepast, met concrete voorbeelden en een korte uitleg, waarom er 2 classes worden gebruikt in HTML
