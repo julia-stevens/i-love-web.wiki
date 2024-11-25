@@ -7,4 +7,4 @@
 #### Noem 2 dingen die je nog wil leren. 
 
 #### Geef 1 iemand een compliment. 
-@ambersr hoi
+hoi
