@@ -72,9 +72,9 @@ Welkom bij mijn _tijdelijke_ I Love Web omgeving
 | vrij | https://github.com/julia-stevens/i-love-web/wiki/sprint-4-%E2%80%90-week-2-%E2%80%90-vrijdag-22-november-2024 |
 | Week 3 | Look and Feel |
 | ma | https://github.com/julia-stevens/i-love-web/wiki/sprint-4-%E2%80%90-week-3-%E2%80%90-maandag-25-november-2024 |
-| di |  |
-| woe |  |
-| do |  |
+| di | https://github.com/julia-stevens/i-love-web/wiki/sprint-4-%E2%80%90-week-3-%E2%80%90-dinsdag-26-november-2024 |
+| woe | https://github.com/julia-stevens/i-love-web/wiki/sprint-4-%E2%80%90-week-3-%E2%80%90-woensdag-27-november-2024 |
+| do | https://github.com/julia-stevens/i-love-web/wiki/sprint-4-%E2%80%90-week-3-%E2%80%90-donderdag-28-november-2024 |
 | vrij |  |
 
 
