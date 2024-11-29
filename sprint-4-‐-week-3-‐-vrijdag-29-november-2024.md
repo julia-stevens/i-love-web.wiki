@@ -4,6 +4,6 @@
 
 #### Connecting Assignees
 
-Tijdens de les hebben we een overzicht gemaakt van de commits, issues en assignees van sprint 5, voor de repo van de styleguide: 
+Tijdens de les hebben we een overzicht gemaakt van de commits, issues en assignees van sprint 4, voor de repo van de styleguide: 
 
  <img src="https://github.com/user-attachments/assets/1fec8e52-5ffd-461e-8bc8-e867d5b20d50" width="800">
