@@ -75,6 +75,6 @@ Welkom bij mijn _tijdelijke_ I Love Web omgeving
 | di | https://github.com/julia-stevens/i-love-web/wiki/sprint-4-%E2%80%90-week-3-%E2%80%90-dinsdag-26-november-2024 |
 | woe | https://github.com/julia-stevens/i-love-web/wiki/sprint-4-%E2%80%90-week-3-%E2%80%90-woensdag-27-november-2024 |
 | do | https://github.com/julia-stevens/i-love-web/wiki/sprint-4-%E2%80%90-week-3-%E2%80%90-donderdag-28-november-2024 |
-| vrij |  |
+| vrij | https://github.com/julia-stevens/i-love-web/wiki/sprint-4-%E2%80%90-week-3-%E2%80%90-vrijdag-29-november-2024 |
 
 
