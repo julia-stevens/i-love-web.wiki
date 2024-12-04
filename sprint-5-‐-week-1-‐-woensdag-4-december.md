@@ -1,0 +1,2 @@
+* Schrijf hoe vel je bent gekomen met de 3e opdracht en wat moet je daar nog voor doen? 
+* Schrijf welk lesje je aan het doen bent en van de JS Fundamentals deeltaak. Wat heb je bij de vorige les geleerd? 
