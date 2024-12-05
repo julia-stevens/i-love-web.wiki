@@ -77,4 +77,24 @@ Welkom bij mijn _tijdelijke_ I Love Web omgeving
 | do | https://github.com/julia-stevens/i-love-web/wiki/sprint-4-%E2%80%90-week-3-%E2%80%90-donderdag-28-november-2024 |
 | vrij | https://github.com/julia-stevens/i-love-web/wiki/sprint-4-%E2%80%90-week-3-%E2%80%90-vrijdag-29-november-2024 |
 
+| Sprint 5 | Fix the Flow |
+| --- | --- |
+| Week 1 | Fix the Flow |
+| ma |  |
+| di |  |
+| woe |  |
+| do |  |
+| vrij |  |
+| Week 2 | Fix the Flow |
+| ma |  |
+| di |  |
+| woe |  |
+| do |  |
+| vrij |  |
+| Week 3 | Fix the Flow |
+| ma |  |
+| di |  |
+| woe |  |
+| do |  |
+| vrij |  |
 
