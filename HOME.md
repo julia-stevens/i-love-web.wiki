@@ -80,10 +80,10 @@ Welkom bij mijn _tijdelijke_ I Love Web omgeving
 | Sprint 5 | Fix the Flow |
 | --- | --- |
 | Week 1 | Fix the Flow |
-| ma |  |
-| di |  |
-| woe |  |
-| do |  |
+| ma | https://github.com/julia-stevens/i-love-web/wiki/sprint-5-%E2%80%90-week-1-%E2%80%90-maandag-2-december |
+| di | https://github.com/julia-stevens/i-love-web/wiki/sprint-5-%E2%80%90-week-1-%E2%80%90-dinsdag-3-december |
+| woe | https://github.com/julia-stevens/i-love-web/wiki/sprint-5-%E2%80%90-week-1-%E2%80%90-woensdag-4-december |
+| do | https://github.com/julia-stevens/i-love-web/wiki/sprint-5-%E2%80%90-week-1-%E2%80%90-donderdag-5-december |
 | vrij |  |
 | Week 2 | Fix the Flow |
 | ma |  |
