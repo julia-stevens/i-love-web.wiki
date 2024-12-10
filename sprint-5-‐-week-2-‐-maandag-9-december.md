@@ -15,4 +15,4 @@ Deze opdracht zou bij verschillende criteria kunnen passen, maar past denk ik he
 Voordat ik de opdracht kan op toevoegen aan Portflow, moet ik ten minste 10 experimenten hebben gemaakt. Ik heb dus nog wat werk te doen. 
 
 #### Welke UI Events kun je nog meer toepassen in de leertaak, voor de opdrachtgever. 
-Ik heb nog niks gedaan met het resizen van de browser, wellicht kan ik dit nog toepassen in de leertaak, aangezien de lay-out verandert door media queries. Misschien kan hier nog een leuke animatie aan toevoegen, of een view transition toggelen (als dit überhaupt kan)
+Ik heb nog niks gedaan met het resizen (`addEventListener("resize")`) van de browser, wellicht kan ik dit nog toepassen in de leertaak, aangezien de lay-out verandert door media queries. Misschien kan hier nog een leuke animatie aan toevoegen, of een view transition toggelen (als dit überhaupt kan)
