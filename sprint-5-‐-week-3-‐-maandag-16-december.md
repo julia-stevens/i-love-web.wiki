@@ -1,3 +1,11 @@
-Stel jezelf 3 studievragen over navigeren en label. 
+# Sprint 5 Fix the Flow 
+## Week 3
+### Maandag 16 december 2024
 
-Wat wil je laten zien bij (de laatste) sprint review aanstaande donderdag? 
+#### Stel jezelf 3 studievragen over navigeren en label. 
+1. 
+2. 
+3. 
+
+#### Wat wil je laten zien bij (de laatste) sprint review aanstaande donderdag? 
+Aanstaande donderdag wil ik de vernieuwde lay-out laten zien. Vanuit de vorige sprint review ging de meeste feedback namelijk hierover. 
