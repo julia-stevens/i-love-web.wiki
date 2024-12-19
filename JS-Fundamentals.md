@@ -5,7 +5,7 @@
 * [Variables](#variables)
 * [Conditions](#conditions)
 * [Arrays I](#arrays-I)
-* [Arrays II & callbacks](#arrays-II-&-callbacks)
+* [Arrays II & callbacks](#arrays-ii--callbacks)
 * [Objects I](#objects-I)
 * [Arrow functions](#arrow-functions)
 * [Implicit return](#implicit-return)
