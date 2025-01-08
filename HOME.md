@@ -98,3 +98,23 @@ Welkom bij mijn _tijdelijke_ I Love Web omgeving
 | do | https://github.com/julia-stevens/i-love-web/wiki/sprint-5-%E2%80%90-week-3-%E2%80%90-donderdag-19-december |
 | vrij |  |
 
+| Sprint 6 | The Startup |
+| --- | --- |
+| Week 1 | The Startup |
+| ma |  |
+| di |  |
+| woe |  |
+| do |  |
+| vrij |  |
+| Week 2 | The Startup |
+| ma |  |
+| di |  |
+| woe |  |
+| do |  |
+| vrij |  |
+| Week 3 | The Startup |
+| ma |  |
+| di |  |
+| woe |  |
+| do |  |
+| vrij |  |
