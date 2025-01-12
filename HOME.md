@@ -1,4 +1,4 @@
-Zie [We love Web]()
+Zie [We love Web](https://github.com/julia-stevens/i-love-web/wiki/We-love-Web)
 
 Zie [JS Fundamentals](https://github.com/julia-stevens/i-love-web/wiki/JS-Fundamentals)
 
