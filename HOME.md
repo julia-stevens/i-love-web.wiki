@@ -1,3 +1,8 @@
+Zie [We love Web]()
+
+Zie [JS Fundamentals](https://github.com/julia-stevens/i-love-web/wiki/JS-Fundamentals)
+
+
 Welkom bij mijn _tijdelijke_ I Love Web omgeving
 
 | Sprint 1 | Your Tribe |
