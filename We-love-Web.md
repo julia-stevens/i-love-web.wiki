@@ -43,9 +43,16 @@
 ![image](https://github.com/user-attachments/assets/eeda6455-e5df-4644-ae5f-b3757ec6181f)
 
 
-# Justus Sturkenboom (13-12)
+# Justus Sturkenboom - Digital Garden (13-12)
 
 ## Geschreven aantekeningen
 ![image](https://github.com/user-attachments/assets/e87778bf-ca6a-40db-8f94-bee8c334671e)
 ![image](https://github.com/user-attachments/assets/0ffcc549-b422-4364-9d8f-8d16f66ff6c3)
+
+# Dave Bitter - The Rise Of AI-Powered Interfaces On The Web
+
+## Geschreven aantekeningen
+![image](https://github.com/user-attachments/assets/b2e014c3-30a7-4187-8f40-76b184fcd4d5)
+![image](https://github.com/user-attachments/assets/3857155e-c625-414a-ab31-09e681a05422)
+![image](https://github.com/user-attachments/assets/27355633-005d-4449-b019-adc5dfd752c9)
 
