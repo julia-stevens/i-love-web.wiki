@@ -106,20 +106,20 @@ Welkom bij mijn _tijdelijke_ I Love Web omgeving
 | Sprint 6 | The Startup |
 | --- | --- |
 | Week 1 | The Startup |
-| ma |  |
-| di |  |
-| woe |  |
-| do |  |
-| vrij |  |
+| ma | https://github.com/julia-stevens/i-love-web/wiki/sprint-6-%E2%80%90-week-1-%E2%80%90-maandag-6-januari-2025 |
+| di | https://github.com/julia-stevens/i-love-web/wiki/sprint-6-%E2%80%90-week-1-%E2%80%90-dinsdag-7-januari-2025 |
+| woe | https://github.com/julia-stevens/i-love-web/wiki/sprint-6-%E2%80%90-week-1-%E2%80%90-woensdag-8-januari-2025 |
+| do | https://github.com/julia-stevens/i-love-web/wiki/sprint-6-%E2%80%90-week-1-%E2%80%90-donderdag-9-januari-2025 |
+| vrij | https://github.com/julia-stevens/i-love-web/wiki/sprint-6-%E2%80%90-week-1-%E2%80%90-vrijdag-10-januari-2025 |
 | Week 2 | The Startup |
-| ma |  |
+| ma | https://github.com/julia-stevens/i-love-web/wiki/sprint-6-%E2%80%90-week-2-%E2%80%90-maandag-13-januari-2025 |
 | di |  |
-| woe |  |
+| woe | https://github.com/julia-stevens/i-love-web/wiki/sprint-6-%E2%80%90-week-2-%E2%80%90-woensdag-15-januari-2025 |
 | do |  |
 | vrij |  |
 | Week 3 | The Startup |
 | ma |  |
 | di |  |
 | woe |  |
-| do |  |
+| do | https://github.com/julia-stevens/i-love-web/wiki/sprint-6-%E2%80%90-week-3-%E2%80%90-donderdag-23-januari-2025 |
 | vrij |  |
