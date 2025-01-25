@@ -3,7 +3,7 @@
 ## Geschreven aantekeningen
 ![image](https://github.com/user-attachments/assets/e79a9bb4-83ae-4b37-b250-065e4afad076)
 
-## Aantekeningen
+## Wat heb ik geleerd? 
 ### Toegankelijkheid
 * Je kunt een screen reader ook grappige dingen laten zeggen 
 * Maak leuke dingen!!
@@ -15,7 +15,7 @@
 ## Geschreven aantekeningen
 ![image](https://github.com/user-attachments/assets/dbc83bdf-9fd4-42ca-9154-ec2cebd7c76a)
 
-## Aantekeningen
+## Wat heb ik geleerd? 
 ### Creative developer
 * dev with eye for creativity
 
@@ -31,10 +31,11 @@
 
 # Dion Pieters (18-10)
 
-## Aantekeningen
+## Wat heb ik geleerd? 
 ### Portfolio
 * Is je eigen portfolio het slechtste product dat je ooit gaat opleveren? 
-* Wat, waarom? Afbakenen, misschien uitbesteden? 
+* Wat, waarom? Afbakenen, of misschien uitbesteden? 
+* Neem tijd om aan je portfolio te werken, en weet dat dit niet 'perfect' kan zijn. 
 
 # Emiel van Betsbrugge (22-11)
 
@@ -42,12 +43,28 @@
 ![image](https://github.com/user-attachments/assets/51fc9391-e60d-442f-a98d-49997da72ee0)
 ![image](https://github.com/user-attachments/assets/eeda6455-e5df-4644-ae5f-b3757ec6181f)
 
+## Wat heb ik geleerd? 
+### Proces van projecten 
+* Ik meer geleerd over het proces van projecten in een bedrijf, dit bestaat bijvoorbeeld uit: pitch, discovery, design, development, q&a, go live en retrospective. 
+* Ook een aantal polish tips: denk ff na, quick wins, focus on low effect, big impact, test en blijf kritisch. 
+* Quality is always the end goal. 
+* Please make the internet fun again. 
 
 # Justus Sturkenboom - Digital Garden (13-12)
 
 ## Geschreven aantekeningen
 ![image](https://github.com/user-attachments/assets/e87778bf-ca6a-40db-8f94-bee8c334671e)
 ![image](https://github.com/user-attachments/assets/0ffcc549-b422-4364-9d8f-8d16f66ff6c3)
+
+## Wat heb ik geleerd? 
+### Digital garden 
+Ik heb o.a. geleerd over de 6 principes van digital gardening: 
+1. Topografie boven tijdlijn 
+2. Continue groei
+3. Imperfectie en publiek leren 
+4. Speels, persoonlijk experimenteel 
+5. Samengaan grote diversiteit en inhoud
+6. Onafhankelijk eigenaarschap
 
 # Dave Bitter - The Rise Of AI-Powered Interfaces On The Web
 
@@ -56,3 +73,9 @@
 ![image](https://github.com/user-attachments/assets/3857155e-c625-414a-ab31-09e681a05422)
 ![image](https://github.com/user-attachments/assets/27355633-005d-4449-b019-adc5dfd752c9)
 
+## Wat heb ik geleerd? 
+### AI powered interfaces
+* UX makes the difference, AI is just another data source
+* Ik heb geleerd over de geschiedenis van voice recognition (zie aantekeningen)
+* Ik heb geleerd dat je op een vrij 'eenvoudige' manier kunt experimenteren met AI, zoals voice recognition 
+* Make cool stuff, **build** don't just discuss
