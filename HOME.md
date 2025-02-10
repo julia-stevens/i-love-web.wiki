@@ -123,3 +123,10 @@ Welkom bij mijn _tijdelijke_ I Love Web omgeving
 | woe |  |
 | do | https://github.com/julia-stevens/i-love-web/wiki/sprint-6-%E2%80%90-week-3-%E2%80%90-donderdag-23-januari-2025 |
 | vrij |  |
+
+| Sprint 7 | Connect Your Tribe |
+| --- | --- |
+| Week 1 |  |
+| Week 2 |  |
+| Week 3 |  |
+
