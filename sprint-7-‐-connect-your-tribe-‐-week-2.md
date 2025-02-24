@@ -76,6 +76,9 @@ Ik ben ook aan de slag gegaan met het leesbaarder schrijven van de fetch links &
 
 ### Vrijdag 14 februari 2025
 #### Code/design review
+
+<img src="https://github.com/user-attachments/assets/778101de-5b8e-440d-84f6-845bdf3fcf4a" width="450">
+
 ##### Gegeven feedback
 * [Amber](https://github.com/ambersr/connect-your-tribe-squad-page/issues/6)
 * [Marcin](https://github.com/MarsGotBars/connect-your-tribe-squad-page/issues/3)
@@ -83,6 +86,12 @@ Ik ben ook aan de slag gegaan met het leesbaarder schrijven van de fetch links &
 
 ##### Ontvangen feedback 
 https://github.com/julia-stevens/connect-your-tribe-squad-page/issues/4
+
+#### Concepten vergelijken & nieuwe ideeën schetsen 
+<img src="https://github.com/user-attachments/assets/704c2b6a-6c9b-402b-a252-db8b65e6176f" width="450">
+<img width="290" alt="image" src="https://github.com/user-attachments/assets/e351441c-c45a-44a8-82e9-75edc691fa6a" />
+<img width="303" alt="image" src="https://github.com/user-attachments/assets/65076343-c019-4b33-9b51-7b6dd47cb654" />
+<img width="274" alt="image" src="https://github.com/user-attachments/assets/fc399c8c-965f-4ea1-bfbe-a004e15fe095" />
 
 #### We love web - Kilian Valkhof
 Bekijk [hier](https://github.com/julia-stevens/i-love-web/wiki/We-love-Web#kilian-valkhof---polypane-14-12-25) mijn aantekeningen van de We love web van Kilian 
