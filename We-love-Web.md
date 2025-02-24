@@ -66,7 +66,7 @@ Ik heb o.a. geleerd over de 6 principes van digital gardening:
 5. Samengaan grote diversiteit en inhoud
 6. Onafhankelijk eigenaarschap
 
-# Dave Bitter - The Rise Of AI-Powered Interfaces On The Web
+# Dave Bitter - The Rise Of AI-Powered Interfaces On The Web (17-01-25)
 
 ## Geschreven aantekeningen
 ![image](https://github.com/user-attachments/assets/b2e014c3-30a7-4187-8f40-76b184fcd4d5)
@@ -79,3 +79,17 @@ Ik heb o.a. geleerd over de 6 principes van digital gardening:
 * Ik heb geleerd over de geschiedenis van voice recognition (zie aantekeningen)
 * Ik heb geleerd dat je op een vrij 'eenvoudige' manier kunt experimenteren met AI, zoals voice recognition 
 * Make cool stuff, **build** don't just discuss
+
+# Kilian Valkhof - Polypane (14-12-25)
+
+## Geschreven aantekeningen
+<img width="326" alt="image" src="https://github.com/user-attachments/assets/1a370530-24f4-4ce0-8303-bb6865fc8d1b" />
+<img width="332" alt="image" src="https://github.com/user-attachments/assets/c9e9c8a1-7090-4c2a-ab8a-6371990751df" />
+<img width="299" alt="image" src="https://github.com/user-attachments/assets/791532ff-44c5-4c3e-90b8-d0efa8f06b17" />
+
+## Wat heb ik geleerd? 
+* Blijf side projects doen, want: 
+  * Vlieguren maken 
+  * Uitvinden wat je leuk vindt
+  * Flexibel blijven in workflow
+
