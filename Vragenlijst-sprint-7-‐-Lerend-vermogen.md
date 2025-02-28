@@ -30,3 +30,4 @@
 | Ik begrijp het verschil tussen client-side JavaScript en server-side JavaScript en wanneer ik welke het handigst in kan zetten | 1 |
 | Ik kan formulierdata die is ge-POST opslaan in een variabele op de server en gebruiken bij het renderen van een pagina | 1 |
 | Ik kan formulierdata die is ge-POST door middel van een POST of PATCH HTTP request opslaan in de REST API | 1 |
+| **TOTAAL** | 37 |
