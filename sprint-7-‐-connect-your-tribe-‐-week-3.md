@@ -116,6 +116,7 @@ Vervolgens hebben we de samenwerking gevisualiseerd met de piek en dal tekening:
 <img width="743" alt="image" src="https://github.com/user-attachments/assets/274c9167-97e1-411e-9186-610579677fd3" />
 
 En gezamenlijk hebben we een tekening gemaakt met het samenwerkingsproces en hoe wij dit ervaren hebben, genaamd: _Van brainstorm tot meesterwerk_ 
+
 <img width="406" alt="image" src="https://github.com/user-attachments/assets/c26cd31f-7d0f-4c53-9a2b-270041716fd2" />
 
 
