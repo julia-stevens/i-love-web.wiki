@@ -93,3 +93,11 @@ Ik heb o.a. geleerd over de 6 principes van digital gardening:
   * Uitvinden wat je leuk vindt
   * Flexibel blijven in workflow
 
+# Cassie Evans - GSAP (07-03-25)
+## Geschreven aantekeningen 
+<img width="313" alt="image" src="https://github.com/user-attachments/assets/a157b2a6-ecc3-44d4-9bbc-4144330caba0" />
+<img width="291" alt="image" src="https://github.com/user-attachments/assets/9ff6cfb9-0252-442c-8d26-4784c2f6073c" />
+<img width="295" alt="image" src="https://github.com/user-attachments/assets/00b089eb-dd09-436e-87c1-ea2313455f07" />
+
+## Wat heb ik geleerd? 
+* Ik heb geleerd wat GSAP is, en waar je het zoal voor kunt gebruiken 
