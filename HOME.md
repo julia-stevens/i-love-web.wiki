@@ -130,3 +130,9 @@ Welkom bij mijn _tijdelijke_ I Love Web omgeving
 | Week 2 | https://github.com/julia-stevens/i-love-web/wiki/sprint-7-%E2%80%90-connect-your-tribe-%E2%80%90-week-2 |
 | Week 3 | https://github.com/julia-stevens/i-love-web/wiki/sprint-7-%E2%80%90-connect-your-tribe-%E2%80%90-week-3 |
 
+| Sprint 8 | Server-Side Rendering |
+| --- | --- |
+| Week 1 |  |
+| Week 2 |  |
+
+
