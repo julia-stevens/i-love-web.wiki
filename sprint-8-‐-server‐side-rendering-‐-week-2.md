@@ -19,3 +19,43 @@
 
 #### 👉 Experiment 6: Haal een lijst van alle unieke fav_tag op, en laat zien hoeveel mensen die tag hebben
 `https://fdnd.directus.app/items/person?fields=fav_tag&filter[fav_tag][_neq]=null&aggregate[count]=fav_tag&groupBy=fav_tag`
+
+[liquid filters](https://shopify.github.io/liquid/)
+#### concat
+Concatenates (joins together) multiple arrays. The resulting array contains all the items from the input arrays.
+
+```
+{% assign fruits = "apples, oranges, peaches" | split: ", " %}
+{% assign vegetables = "carrots, turnips, potatoes" | split: ", " %}
+
+{% assign everything = fruits | concat: vegetables %}
+
+{% for item in everything %}
+- {{ item }}
+{% endfor %}
+```
+
+#### floor
+Rounds an input down to the nearest whole number. Liquid tries to convert the input to a number before the filter is applied.
+
+```
+{{ 1.2 | floor }}
+{{ 2.0 | floor }}
+{{ 183.357 | floor }}
+```
+
+#### escape
+Escapes a string by replacing characters with escape sequences (so that the string can be used in a URL, for example). It doesn’t change strings that don’t have anything to escape.
+
+```
+{{ "Have you read 'James & the Giant Peach'?" | escape }}
+```
+> Have you read &#39;James &amp; the Giant Peach&#39;?
+
+#### default
+Sets a default value for any variable with no assigned value. default will show its value if the input is nil, false, or empty.
+`<title>{{ pageTitle | default: "Oncollaboration" }}</title>`
+
+#### strip_html
+Removes any HTML tags from a string.
+`<p>{{ webinar.description | strip_html }}</p>`
