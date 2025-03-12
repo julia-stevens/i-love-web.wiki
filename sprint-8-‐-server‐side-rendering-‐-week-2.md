@@ -34,6 +34,12 @@ Concatenates (joins together) multiple arrays. The resulting array contains all 
 - {{ item }}
 {% endfor %}
 ```
+> - apples
+> - oranges
+> - peaches
+> - carrots
+> - turnips
+> - potatoes
 
 #### floor
 Rounds an input down to the nearest whole number. Liquid tries to convert the input to a number before the filter is applied.
@@ -43,6 +49,9 @@ Rounds an input down to the nearest whole number. Liquid tries to convert the in
 {{ 2.0 | floor }}
 {{ 183.357 | floor }}
 ```
+> 1
+> 2
+> 183
 
 #### escape
 Escapes a string by replacing characters with escape sequences (so that the string can be used in a URL, for example). It doesn’t change strings that don’t have anything to escape.
