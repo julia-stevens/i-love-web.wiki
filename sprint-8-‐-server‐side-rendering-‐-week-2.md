@@ -68,3 +68,22 @@ Sets a default value for any variable with no assigned value. default will show 
 #### strip_html
 Removes any HTML tags from a string.
 `<p>{{ webinar.description | strip_html }}</p>`
+
+### vrijdag 14 maart 2025
+> Hoe kunnen we goed werken in de studio? 
+
+#### Wat gaat goed in de studio? 
+* Fijne open ruimte met veel licht
+* Makkelijk samenwerken en overleggen 
+* Whiteboard voor iedere groep
+
+#### Wat gaat minder goed in de studio? 
+* Veel lawaai
+* Snel warm 
+* Soms erg vol 
+* Veel heen en weer geloop van allerlei mensen 
+* Hele irritante stoelen als je met veel mensen op elkaar zit
+
+#### Ideeën 
+* Timestamps voor lessen (misschien stilte momenten)
+* Ruimte afsluiten voor mensen die samen willen zitten/ mensen die stilte willen
