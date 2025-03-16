@@ -1,6 +1,28 @@
 # Sprint 8 - Server-side Rendering 
 ## Week 2
-### woensdag 12 maart 2025
+### Maandag 10 maart 2025
+Maandag kregen we een workshop over routing, request en response. Dit ging ook over URL design. 
+
+<img width="514" alt="image" src="https://github.com/user-attachments/assets/aa6abf29-c703-4d08-b893-a1f99b6b7ce9" />
+
+Op basis van de les, heb ik de issue aangemaakt en hieraan gewerkt: 
+* [URL redesign & refactor](https://github.com/julia-stevens/server-side-rendering-server-side-website/issues/8)
+* [404 pagina](https://github.com/julia-stevens/server-side-rendering-server-side-website/issues/9)
+* [breadcrumbs](https://github.com/julia-stevens/server-side-rendering-server-side-website/issues/10)
+
+### Dinsdag 11 maart 2025
+Vandaag heb ik o.a. gewerkt aan het maken van dynamische titles. 
+
+```liquid
+<title>{{ pageTitle | default: "Oncollaboration" }}</title>
+```
+
+```liquid
+{% assign pageTitle = "Home | Oncollaboration" %}
+{% include "partials/head.liquid" %}
+```
+
+### Woensdag 12 maart 2025
 
 #### 👉 Experiment 1: Ik wil alle studenten gesorteerd op name
 `https://fdnd.directus.app/items/person?fields=name&sort=name`
@@ -69,7 +91,11 @@ Sets a default value for any variable with no assigned value. default will show 
 Removes any HTML tags from a string.
 `<p>{{ webinar.description | strip_html }}</p>`
 
-### vrijdag 14 maart 2025
+### Donderdag 13 maart 2025
+Vandaag heb ik de sprint review gehouden met mijn groep en de opdrachtgever. Op basis van de gegeven feedback heb ik vervolgstappen opgesteld. 
+Zie dit issue voor de hele documentatie: https://github.com/julia-stevens/server-side-rendering-server-side-website/issues/11
+
+### Vrijdag 14 maart 2025
 > Hoe kunnen we goed werken in de studio? 
 
 #### Wat gaat goed in de studio? 
