@@ -132,7 +132,11 @@ Welkom bij mijn _tijdelijke_ I Love Web omgeving
 
 | Sprint 8 | Server-Side Rendering |
 | --- | --- |
+| Week 1 | https://github.com/julia-stevens/i-love-web/wiki/sprint-8-%E2%80%90-server%E2%80%90side-rendering-%E2%80%90-week-1 |
+| Week 2 | https://github.com/julia-stevens/i-love-web/wiki/sprint-8-%E2%80%90-server%E2%80%90side-rendering-%E2%80%90-week-2 |
+
+| Sprint 9 | The Web is for Everyone |
+| --- | --- |
 | Week 1 |  |
 | Week 2 |  |
-
-
+| Week 3 |  |
