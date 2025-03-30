@@ -101,3 +101,9 @@ Ik heb o.a. geleerd over de 6 principes van digital gardening:
 
 ## Wat heb ik geleerd? 
 * Ik heb geleerd wat GSAP is, en waar je het zoal voor kunt gebruiken 
+
+# Ischa Gast - A11Y (30-03-2025)
+## Geschreven aantekeningen 
+<img width="752" alt="image" src="https://github.com/user-attachments/assets/ce4859ba-a753-42ea-9d79-eed1c8dfa659" />
+
+## Wat heb ik geleerd?
