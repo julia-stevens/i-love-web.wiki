@@ -107,3 +107,5 @@ Ik heb o.a. geleerd over de 6 principes van digital gardening:
 <img width="752" alt="image" src="https://github.com/user-attachments/assets/ce4859ba-a753-42ea-9d79-eed1c8dfa659" />
 
 ## Wat heb ik geleerd?
+* Vaak onwetendheid 
+* Hoe verbeteren: correcte HTML, koppen structuur, 'lees meer' links, focus styles, contrast en samen doen
