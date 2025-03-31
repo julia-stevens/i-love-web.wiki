@@ -137,6 +137,6 @@ Welkom bij mijn _tijdelijke_ I Love Web omgeving
 
 | Sprint 9 | The Web is for Everyone |
 | --- | --- |
-| Week 1 |  |
-| Week 2 |  |
+| Week 1 | https://github.com/julia-stevens/i-love-web/wiki/sprint-9-%E2%80%90-the-web-is-for-everyone-%E2%80%90-week-1 |
+| Week 2 | https://github.com/julia-stevens/i-love-web/wiki/sprint-9-%E2%80%90-the-web-is-for-everyone-%E2%80%90-week-2 |
 | Week 3 |  |
