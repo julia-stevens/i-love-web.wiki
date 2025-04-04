@@ -30,4 +30,4 @@
 | Ik begrijp het verschil tussen client-side JavaScript en server-side JavaScript en wanneer ik welke het handigst in kan zetten | 2 | Ik begrijp het verschil, maar kan dit nog niet helemaal goed uitleggen/toepassen |
 | Ik kan formulierdata die is ge-POST opslaan in een variabele op de server en gebruiken bij het renderen van een pagina | 3 | [render ge-POST data bookmakrs](https://github.com/julia-stevens/the-web-is-for-everyone-interactive-functionality/blob/1f309e509062043189d6d35e400c53c03555ff47/server.js#L129) |
 | Ik kan formulierdata die is ge-POST door middel van een POST of PATCH HTTP request opslaan in de REST API | 2 | Ik heb dit toegepast, maar heb dit gebaseerd op aangeboden code (dus niet helemaal zelfstandig). [bookmarks POST](https://github.com/julia-stevens/the-web-is-for-everyone-interactive-functionality/blob/1f309e509062043189d6d35e400c53c03555ff47/server.js#L198-L205) |
-| **TOTAAL** |  | 
+| **TOTAAL** | 62 punten | 
