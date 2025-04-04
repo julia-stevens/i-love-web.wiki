@@ -7,7 +7,7 @@
 |--------|--------|--------|
 | Ik kan uitleggen wat NodeJS is en waarvoor het gebruikt wordt | 3 | [Uitleg in README](https://github.com/julia-stevens/the-web-is-for-everyone-interactive-functionality?tab=readme-ov-file#uitleg-nodejs-express-en-liquid) |
 | Ik weet wat het doel van package.json is en heb hier aanpassingen in gemaakt | 0 | Ik ben hier niet aan toegekomen |
-| Ik heb met npm packages geïnstalleerd en gebruikt in het bestand server.js | 2/3 | [method-override](https://github.com/julia-stevens/the-web-is-for-everyone-interactive-functionality/blob/1f309e509062043189d6d35e400c53c03555ff47/package.json#L28) |
+| Ik heb met npm packages geïnstalleerd en gebruikt in het bestand server.js | 2 | [method-override](https://github.com/julia-stevens/the-web-is-for-everyone-interactive-functionality/blob/1f309e509062043189d6d35e400c53c03555ff47/package.json#L28) |
 | Ik kan met commando’s in de terminal een NodeJS project stoppen en starten | 3 | `npm start` `control + c` |
 | Ik weet waarom ik mijn NodeJS project regelmatig moet herstarten en kan dit uitleggen | 3 | Wijzigingen worden niet automatisch opgeslagen, verbindingen opnieuw opzetten |
 | Ik heb een strategie voor debuggen in NodeJS | 2 | `console.log`, Google |
@@ -17,7 +17,7 @@
 | Ik heb gebruik gemaakt van een request parameter om specifieke data te laden | 3 | [request bij filter](https://github.com/julia-stevens/the-web-is-for-everyone-interactive-functionality/blob/1f309e509062043189d6d35e400c53c03555ff47/server.js#L59-L61) |
 | Ik kan uitleggen wat Liquid doet en waarom het nodig is om met Express.js een website te maken | 3 | [Uitleg in README](https://github.com/julia-stevens/the-web-is-for-everyone-interactive-functionality?tab=readme-ov-file#uitleg-nodejs-express-en-liquid) |
 | Ik weet hoe ik data naar Liquid verstuur om dit te gebruiken bij het renderen van een pagina | 3 | [response render `/webinars`](https://github.com/julia-stevens/the-web-is-for-everyone-interactive-functionality/blob/1f309e509062043189d6d35e400c53c03555ff47/server.js#L78-L84) |
-| Ik weet hoe ik Liquid filters toe kan passen en waar ik kan vinden hoe die werken | 2/3 | [liquid filters hoofdletter gebruik](https://github.com/julia-stevens/the-web-is-for-everyone-interactive-functionality/blob/1f309e509062043189d6d35e400c53c03555ff47/views/partials/sort-filter.liquid#L35-L46) |
+| Ik weet hoe ik Liquid filters toe kan passen en waar ik kan vinden hoe die werken | 3 | [liquid filters hoofdletter gebruik](https://github.com/julia-stevens/the-web-is-for-everyone-interactive-functionality/blob/1f309e509062043189d6d35e400c53c03555ff47/views/partials/sort-filter.liquid#L35-L46) |
 | Ik heb een nieuwe route gemaakt en nieuwe data meegegeven aan een Liquid view | 3 | [`/webinars` route](https://github.com/julia-stevens/the-web-is-for-everyone-interactive-functionality/blob/1f309e509062043189d6d35e400c53c03555ff47/server.js#L37-L85) |
 | Ik weet waar een foreach loop voor gebruikt wordt en pas het toe in een Liquid view om HTML te renderen | 3 | [loop alle webinars](https://github.com/julia-stevens/the-web-is-for-everyone-interactive-functionality/blob/1f309e509062043189d6d35e400c53c03555ff47/views/webinars.liquid#L22-L24) |
 | Ik kan in Liquid een controle maken waarmee de avatar niet getoond wordt als deze niet in whois.fdnd.nl is ingevuld | 3 | [`default`](https://github.com/julia-stevens/connect-your-tribe-team-squad-page-flex/blob/b4650808616c838261ccdb0b43464ee33783117c/views/index.liquid#L41) |
