@@ -6,7 +6,7 @@
 | Vraag | Punten | Code voorbeeld |
 |--------|--------|--------|
 | Ik kan uitleggen wat NodeJS is en waarvoor het gebruikt wordt | 3 | [Uitleg in README](https://github.com/julia-stevens/the-web-is-for-everyone-interactive-functionality?tab=readme-ov-file#uitleg-nodejs-express-en-liquid) |
-| Ik weet wat het doel van package.json is en heb hier aanpassingen in gemaakt | 0 | Ik ben hier niet aan toegekomen |
+| Ik weet wat het doel van package.json is en heb hier aanpassingen in gemaakt | 2 | [method-override](https://github.com/julia-stevens/the-web-is-for-everyone-interactive-functionality/blob/1f309e509062043189d6d35e400c53c03555ff47/package.json#L28) |
 | Ik heb met npm packages geïnstalleerd en gebruikt in het bestand server.js | 2 | [method-override](https://github.com/julia-stevens/the-web-is-for-everyone-interactive-functionality/blob/1f309e509062043189d6d35e400c53c03555ff47/package.json#L28) |
 | Ik kan met commando’s in de terminal een NodeJS project stoppen en starten | 3 | `npm start` `control + c` |
 | Ik weet waarom ik mijn NodeJS project regelmatig moet herstarten en kan dit uitleggen | 3 | Wijzigingen worden niet automatisch opgeslagen, verbindingen opnieuw opzetten |
@@ -30,4 +30,4 @@
 | Ik begrijp het verschil tussen client-side JavaScript en server-side JavaScript en wanneer ik welke het handigst in kan zetten | 2 | Ik begrijp het verschil, maar kan dit nog niet helemaal goed uitleggen/toepassen |
 | Ik kan formulierdata die is ge-POST opslaan in een variabele op de server en gebruiken bij het renderen van een pagina | 3 | [render ge-POST data bookmakrs](https://github.com/julia-stevens/the-web-is-for-everyone-interactive-functionality/blob/1f309e509062043189d6d35e400c53c03555ff47/server.js#L129) |
 | Ik kan formulierdata die is ge-POST door middel van een POST of PATCH HTTP request opslaan in de REST API | 2 | Ik heb dit toegepast, maar heb dit gebaseerd op aangeboden code (dus niet helemaal zelfstandig). [bookmarks POST](https://github.com/julia-stevens/the-web-is-for-everyone-interactive-functionality/blob/1f309e509062043189d6d35e400c53c03555ff47/server.js#L198-L205) |
-| **TOTAAL** | 62 punten | 
+| **TOTAAL** | 64 punten | 
