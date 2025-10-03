@@ -25,3 +25,14 @@
 - vraag om hulp
 - leer samenwerken 
 - build, build, build
+
+> ### vrij 3 okt '25
+## martijn nieuwenhuizen
+### een product maken dat echt aansluit bij de wensen van je (opdrachtgever) gebruiker
+- don't be boring
+- don't be lazy
+- fresk digital: nos*nsf, hertek
+- human centered 
+- discover & strategise: onderzoek en voorstel 
+- create & launch: maken
+- optimise & grow: optimaliseren en uitbouwen
